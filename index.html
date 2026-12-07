@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بستنی نوبهار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🍨 بستنی <span>نوبهار</span></div>
+        <nav>
+            <a href="#home" data-view="home">صفحه اصلی</a>
+            <a href="#products" data-view="products">محصولات</a>
+            <a href="#cart" data-view="cart">🛒 سبد خرید <span class="cart-badge cart-count">0</span></a>
+            <a href="#about" data-view="about">درباره ما</a>
+        </nav>
+    </header>
+
+    <!-- صفحه اصلی -->
+    <section id="home" class="view">
+        <div class="hero">
+            <div class="hero-text">
+                <p class="subtitle">طعم شیرین خاطرات</p>
+                <h1>بستنی <span>نوبهار</span></h1>
+                <p class="description">
+                    بستنی، آبمیوه‌های طبیعی و باقلوای خوشمزه با بهترین مواد اولیه و کیفیتی ویژه.
+                </p>
+                <a href="#products" class="hero-btn">مشاهده محصولات</a>
+            </div>
+            <div class="hero-image">
+                <div class="ice-cream">🍨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- صفحه محصولات -->
+    <section id="products" class="view shop">
+        <h1 id="category-title">🍨 انواع بستنی</h1>
+        <div class="cat-tabs">
+            <button class="cat-btn" data-cat="icecream">🍨 بستنی</button>
+            <button class="cat-btn" data-cat="juice">🍹 آبمیوه</button>
+            <button class="cat-btn" data-cat="baklava">🍯 باقلوا</button>
+        </div>
+        <div id="product-list"></div>
+    </section>
+
+    <!-- صفحه سبد خرید -->
+    <section id="cart" class="view cart-page">
+        <h1>🛒 سبد خرید</h1>
+        <p id="empty-msg" class="empty-msg">سبد خرید شما خالی است.</p>
+        <div id="cart-items"></div>
+        <div id="cart-summary" class="cart-summary">
+            <span>جمع کل:</span>
+            <strong id="cart-total">۰ تومان</strong>
+        </div>
+    </section>
+
+    <!-- صفحه درباره ما -->
+    <section id="about" class="view about">
+        <div class="about-text">
+            <h2>درباره ما</h2>
+            <h3>🍨 بستنی نوبهار</h3>
+            <p>
+                بستنی نوبهار با بهترین مواد اولیه،
+                انواع بستنی، آبمیوه‌های طبیعی و باقلواهای خوشمزه
+                را با کیفیتی ویژه به شما ارائه می‌دهد.
+            </p>
+            <p>هدف ما ساختن لحظاتی شیرین و خاطره‌انگیز برای شماست.</p>
+            <div class="contact-info">
+                <p>📞 شماره تماس: ۰۹۱۲۱۲۳۴۵۶۷</p>
+                <p>📍 آدرس: تهران، خیابان بهار</p>
+                <p>🕒 ساعت کاری: ۱۰ صبح تا ۱۲ شب</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
